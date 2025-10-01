@@ -1,0 +1,13 @@
+.idea
+/vendor
+composer.phar
+composer.lock
+.DS_Store
+.phpunit.result.*
+/fixer.json
+.php-cs-fixer.cache
+/.composer_tmp
+/.cache_php
+phpunit.xml
+/tests/runtime
+tmp

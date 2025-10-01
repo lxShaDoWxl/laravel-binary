@@ -1,0 +1,21 @@
+includes:
+  - vendor/nunomaduro/larastan/extension.neon
+#  - phpstan-baseline.neon
+#  - vendor/timeweb/phpstan-enum/extension.neon
+#  - vendor/phpstan/phpstan-strict-rules/rules.neon
+
+parameters:
+
+    paths:
+        - ./src
+
+    # The level 9 is the highest level
+    level: 5
+
+    #ignoreErrors:
+    #    - '#PHPDoc tag @var#'
+
+    checkModelProperties: true
+    noUnnecessaryCollectionCall: true
+    checkOctaneCompatibility: false
+
